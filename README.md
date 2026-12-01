@@ -4,6 +4,8 @@ A full-stack, real-time campus and hostel operations platform built with **FastA
 
 **Live Demo:** [campus-management-system.netlify.app](https://campus-management-system.netlify.app/)
 
+**A campus ERP designed for institutional use; currently deployed on free-tier Render and MongoDB Atlas, with paid infrastructure and deployment tuning needed for a college rollout.**
+
 ## Problem Solved
 
 Colleges and hostels typically manage student onboarding, room occupancy, daily roll-call attendance, and fee ledgers across disconnected files. This causes:
