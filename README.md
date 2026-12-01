@@ -76,7 +76,7 @@ Campus Management/
 
 1. **Clone the repository**
    ```bash
-   git clone <your-repo-url>
+   git clone https://github.com/dibyajyotimishra001/Campus-Management
    cd "Campus Management/Backend"
    ```
 
